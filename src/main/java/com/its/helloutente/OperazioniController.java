@@ -21,6 +21,7 @@ public class OperazioniController {
     }
 
     @GetMapping("/moltiplicazione")
+    public Integer Moltiplicazione(@RequestParam Integer num1,
                                    @RequestParam Integer num2){
         return  num1 * num2;
     }
